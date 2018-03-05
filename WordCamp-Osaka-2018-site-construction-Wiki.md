@@ -1,1 +1,0 @@
-# WordCamp Osaka 2018 site construction Wiki
