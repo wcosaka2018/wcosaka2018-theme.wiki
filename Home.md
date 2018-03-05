@@ -1,1 +1,1 @@
-Welcome to the wcosaka2018-theme wiki!
+# WordCamp Osaka 2018 site construction Wiki
