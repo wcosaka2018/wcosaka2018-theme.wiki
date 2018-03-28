@@ -26,7 +26,21 @@ WordCampサイトには、WordCampサイト用のプラグインが予めイン�
 （[WordCamp Osaka 2018 の開発環境](https://github.com/wcosaka2018/wc-vccw) ではプラグインを自動でダウンロードするようにしています)
 
 #### 公式リポジトリにあるプラグイン
+* [Gutenberg](https://wordpress.org/plugins/gutenberg/)
+* [CampTix Event Ticketing](https://wordpress.org/plugins/camptix/)
+* [CampTix PagSeguro](https://wordpress.org/plugins/camptix-pagseguro/)
+* [CampTix PayFast Payment Gateway](https://wordpress.org/plugins/camptix-payfast-gateway/)
+* [CampTix Network Tools](https://wordpress.org/plugins/camptix-network-tools/)
+* [Email Post Changes](https://wordpress.org/plugins/email-post-changes/)
+* [Jetpack](https://wordpress.org/plugins/jetpack/)
+* [WP Multibyte Patch](https://wordpress.org/plugins/wp-multibyte-patch/)
+* [WordPress Importer](https://wordpress.org/plugins/wordpress-importer/)
+* [Tagregator](https://wordpress.org/plugins/tagregator/)
 
 #### 公式リポジトリにないプラグイン(通常)
+SVNのリポジトリからダウンロードします
+* https://meta.svn.wordpress.org/sites/trunk/wordcamp.org/public_html/wp-content/plugins/
 
 #### 公式リポジトリにないプラグイン(mu-plugin)
+`mu-plugin`内に以下SVNリポジトリのプラグインをすべて入れます
+* https://meta.svn.wordpress.org/sites/trunk/wordcamp.org/public_html/wp-content/mu-plugins/
