@@ -6,7 +6,7 @@
 * [Wocker](https://wckr.github.io/)
 * [Local by FlyWheel](https://local.getflywheel.com/)
 
-他にもいろいろあるかと思いますので、ご自身で使いやすいものを選んだらいいと思います。
+他にもいろいろあるかと思いますので、ご自身で使いやすいものを選んだらいいと思います。  
 **WordCamp Osaka 2018 では [vccwをカスタマイズしたもの](https://github.com/wcosaka2018/wc-vccw) を利用しています**
 
 ## 構築の際の注意
